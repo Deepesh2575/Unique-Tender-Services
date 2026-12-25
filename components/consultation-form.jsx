@@ -68,12 +68,15 @@ export default function ConsultationForm() {
         <option value="" disabled>
           Select a service
         </option>
-        <option>GeM portal support</option>
-        <option>Tender discovery and information</option>
-        <option>Bid management and tender results</option>
-        <option>Catalogue management</option>
-        <option>Compliance and advisory</option>
-        <option>Web development</option>
+        <option>Gem Portal Registration</option>
+        <option>Tender Information</option>
+        <option>Tender Bidding and Result</option>
+        <option>Catalogue Management</option>
+        <option>Vendor Assessment / OEM Panel Creation</option>
+        <option>Gem Brand Approval</option>
+        <option>Web Development Services</option>
+        <option>ISO, UDYAM or Trademark Certificate</option>
+        <option>Startup, DSC, CE or EN Certificate</option>
         <option>Not sure yet</option>
       </select>
 

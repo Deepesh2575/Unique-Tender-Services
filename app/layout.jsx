@@ -5,6 +5,9 @@ export const metadata = {
   description:
     "Practical GeM, tender discovery, bid preparation and compliance support for businesses in Bhilai, Chhattisgarh.",
   applicationName: "Unique Tender Services",
+  icons: {
+    icon: "/assets/logo.png",
+  },
 };
 
 export default function RootLayout({ children }) {

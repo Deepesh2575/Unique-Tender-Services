@@ -7,44 +7,51 @@ const services = [
   {
     number: "01",
     icon: "gem",
-    title: "GeM portal support",
+    title: "Gem Portal Registration",
     description:
-      "Seller registration, catalogue setup, brand approval, and OEM or vendor assessment guidance.",
+      "Welcome to the GEM Portal, your gateway to accessing government e-marketplace services seamlessly and efficiently. Whether you are a buyer or a seller, the GEM Portal simplifies the procurement process, making it easier for you to do business with government departments.",
   },
   {
     number: "02",
     icon: "search",
-    title: "Tender discovery",
+    title: "Tender Information",
     description:
-      "Find relevant opportunities and understand the key dates, eligibility, and documentation.",
+      "A Tender Information Service typically provides details about upcoming or ongoing procurement opportunities from various organizations. This service is designed to help businesses identify opportunities to bid for contracts.",
   },
   {
     number: "03",
     icon: "document",
-    title: "Bid management",
+    title: "Tender Bidding and Result",
     description:
-      "Organise bid documents, address tender criteria, and prepare a clear response for submission.",
+      "Tender bidding is a competitive process through which organizations, businesses, or government entities solicit proposals from suppliers or contractors to undertake a specific project or provide goods and services. The results of a tender bidding process are usually made public to ensure transparency.",
   },
   {
     number: "04",
     icon: "catalogue",
-    title: "Catalogue management",
+    title: "Catalogue Management",
     description:
-      "Present product details and listings clearly across your GeM catalogue.",
+      "Tender Services involve submitting bids for contracts, typically for large-scale public or private sector projects. A comprehensive catalogue ensures that all products or services that a company offers are readily available for tender proposals.",
   },
   {
     number: "05",
     icon: "shield",
-    title: "Compliance & advisory",
+    title: "Vendor Assessment / OEM Panel Creation",
     description:
-      "Work through required documents, declarations, and technical or commercial criteria.",
+      "Vendor assessment and OEM panel creation are critical processes in tender services, helping organizations ensure they collaborate with reliable and competent suppliers. These processes are designed to evaluate and qualify vendors based on specific criteria before they are invited to participate in tenders.",
   },
   {
     number: "06",
     icon: "web",
-    title: "Web development",
+    title: "Gem Brand Approval",
     description:
-      "Build a clear digital presence with practical website design and development support.",
+      "The approval of specific brands for supply or services under the Government e-Marketplace (GeM) portal in India. This platform is designed to facilitate procurement by government bodies, ensuring transparency, efficiency, and speed in the process.",
+  },
+  {
+    number: "07",
+    icon: "document",
+    title: "Web Development Services",
+    description:
+      "In today's digital age, a strong online presence is crucial for the success of any business. Unique Tender Services specializes in practical web development solutions that look professional and function seamlessly.",
   },
 ];
 
@@ -124,6 +131,44 @@ const processSteps = [
   },
 ];
 
+const certificationServices = [
+  {
+    title: "ISO Certificate",
+    description:
+      "ISO certification involves different pathways depending on whether the certification body is accredited by the International Accreditation Forum (IAF).",
+  },
+  {
+    title: "UDYAM Certificate",
+    description:
+      "A government initiative in India designed to promote small and medium enterprises (SMEs) by providing businesses with a unique identification number and access to various benefits.",
+  },
+  {
+    title: "Trademark Certificate",
+    description:
+      "Trademark certification is the process of legally registering a trademark to protect a brand, logo, or slogan associated with goods or services.",
+  },
+  {
+    title: "Startup Certificate",
+    description:
+      "Recognition given to businesses that qualify as startups under specific government criteria. The Startup India initiative provides certification to encourage innovation.",
+  },
+  {
+    title: "DSC Certificate",
+    description:
+      "A Digital Signature Certificate is an electronic document that serves as a secure digital identity for individuals or organizations for authenticated and secure digital transactions.",
+  },
+  {
+    title: "CE Certificate",
+    description:
+      "A CE Certificate indicates that a product meets the safety, health, and environmental protection standards required for products sold within the European Economic Area.",
+  },
+  {
+    title: "EN Certificate",
+    description:
+      "An EN Certificate indicates that a product conforms to European Norms set by the European Committee for Standardization or the European Committee.",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
@@ -148,8 +193,10 @@ export default function HomePage() {
                 <em>clear action.</em>
               </h1>
               <p className="hero-description">
-                GeM onboarding, tender discovery, and bid preparation—practical
-                support to help your business take its next step.
+                Welcome to Unique Tenders Consultancy. With a wealth of experience
+                in tender consultation, we specialize in strategic advice,
+                tailored solutions, and hands-on support to help businesses secure
+                the contracts they deserve.
               </p>
               <div className="hero-actions">
                 <a className="button button-gold" href="#contact">
@@ -214,6 +261,72 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="why section-space" id="why-us">
+          <div className="container why-layout">
+            <div className="why-heading">
+              <p className="eyebrow">
+                <span className="eyebrow-mark" />
+                WHY CHOOSE US
+              </p>
+              <h2>Experience that helps you move forward.</h2>
+            </div>
+            <div className="why-grid">
+              <article>
+                <span>01</span>
+                <h3>Expertise</h3>
+                <p>
+                  Our team has combined experience in procurement, tendering,
+                  and bid management across various industries.
+                </p>
+              </article>
+              <article>
+                <span>02</span>
+                <h3>Tailored Solution</h3>
+                <p>
+                  We offer personalized consultation services to fit your
+                  specific business goals and tender requirements.
+                </p>
+              </article>
+              <article>
+                <span>03</span>
+                <h3>Proven Success</h3>
+                <p>
+                  Our clients have won high-value contracts thanks to strategic
+                  guidance and professional bid support.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="certifications section-space" id="certifications">
+          <div className="container">
+            <div className="certifications-heading">
+              <p className="eyebrow">
+                <span className="eyebrow-mark" />
+                CERTIFICATION SERVICES
+              </p>
+              <h2>Credentials for your business.</h2>
+              <p>
+                Support for the certificates and registrations needed to build
+                trust, qualify for opportunities, and grow with confidence.
+              </p>
+            </div>
+            <div className="certification-grid">
+              {certificationServices.map((service, index) => (
+                <article key={service.title}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                  <a className="text-link" href="#contact">
+                    Know more <span aria-hidden="true">↗</span>
+                  </a>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="journey-ribbon" aria-label="Tender support stages">
           <div className="container ribbon-layout">
             <span className="ribbon-label">SUPPORT THROUGH THE JOURNEY</span>
@@ -241,8 +354,10 @@ export default function HomePage() {
                 <em>parts.</em>
               </h2>
               <p className="services-intro">
-                Get help with the details at every stage—from setting up your
-                GeM profile to preparing a careful bid response.
+                Welcome to Unique Tender Services, your trusted partner in
+                navigating the complex world of tenders and procurement. Get
+                hands-on support at every stage—from GeM registration to preparing
+                a careful bid response.
               </p>
               <div className="services-principles">
                 <span><i>01</i> Understand the requirements</span>
@@ -382,16 +497,11 @@ export default function HomePage() {
       <footer className="site-footer">
         <div className="container footer-main">
           <a className="brand brand-footer" href="#home">
-            <span className="brand-symbol" aria-hidden="true">
-              <svg viewBox="0 0 42 42" fill="none">
-                <path d="M8 7h17l9 9v19H8V7Z" />
-                <path d="M25 7v10h9M14 23h14M14 28h10" />
-                <path d="m14 17 2.4 2.4 4.7-5" />
-              </svg>
-            </span>
-            <span className="brand-name">
-              UNIQUE TENDER <small>SERVICES</small>
-            </span>
+            <img
+              className="brand-logo brand-logo-footer"
+              src="/assets/logo.png"
+              alt="Unique Tender Services"
+            />
           </a>
           <p className="footer-tagline">
             Practical guidance for a clearer tender journey.
@@ -399,6 +509,7 @@ export default function HomePage() {
           <nav className="footer-nav" aria-label="Footer navigation">
             <a href="#services">Services</a>
             <a href="#about">Our approach</a>
+            <a href="#certifications">Certifications</a>
             <a href="#process">How it works</a>
             <a href="#contact">Contact</a>
           </nav>
