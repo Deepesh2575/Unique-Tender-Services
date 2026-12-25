@@ -1,14 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import WebsiteLanguageToggle from "./website-language-toggle";
 
 const links = [
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "Our approach" },
-  { href: "#certifications", label: "Certifications" },
-  { href: "#process", label: "How it works" },
-  { href: "#contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About us" },
+  { href: "/services", label: "Services" },
+  { href: "/certifications", label: "Certifications" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function SiteHeader() {
@@ -32,9 +33,9 @@ export default function SiteHeader() {
       </div>
       <div className="nav-shell">
         <div className="container nav-wrap">
-          <a
+          <Link
             className="brand"
-            href="#home"
+            href="/"
             aria-label="Unique Tender Services home"
             onClick={closeMenu}
           >
@@ -43,7 +44,7 @@ export default function SiteHeader() {
               src="/assets/logo.png"
               alt="Unique Tender Services"
             />
-          </a>
+          </Link>
           <button
             className="menu-toggle"
             type="button"
@@ -61,17 +62,17 @@ export default function SiteHeader() {
             aria-label="Main navigation"
           >
             {links.map((link) => (
-              <a href={link.href} key={link.href} onClick={closeMenu}>
+              <Link href={link.href} key={link.href} onClick={closeMenu}>
                 {link.label}
-              </a>
+              </Link>
             ))}
-            <a
+            <Link
               className="nav-call"
-              href="tel:+917898341428"
+              href="/contact"
               onClick={closeMenu}
             >
-              Talk to a consultant <span aria-hidden="true">↗</span>
-            </a>
+              Get in touch <span aria-hidden="true">↗</span>
+            </Link>
           </nav>
         </div>
       </div>

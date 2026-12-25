@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 
 export default function WebsiteLanguageToggle() {
+  const pathname = usePathname();
   const [language, setLanguage] = useState("en");
   const [isTranslating, setIsTranslating] = useState(false);
   const originalTextRef = useRef(new Map());
@@ -11,9 +13,10 @@ export default function WebsiteLanguageToggle() {
   useEffect(() => {
     const savedLanguage = window.localStorage.getItem("uts-language");
     if (savedLanguage === "hi") {
+      setLanguage("hi");
       switchToHindi();
     }
-  }, []);
+  }, [pathname]);
 
   function collectTextNodes() {
     const root = document.querySelector("body");
